@@ -1,0 +1,73 @@
+img.recipe {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-height: 250px;
+    height: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    font-size: xx-large;
+    font-family: cursive;
+    font-weight: 500;
+}
+
+h3.maker {
+    font-size: small;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #3a8ddd;
+}
+
+button {
+    margin: 50px;
+    font-family: inherit;
+}
+
+
+/* Fill button styling */
+
+.fill {
+    font-size: 20px;
+    font-weight: 200;
+    letter-spacing: 1px;
+    padding: 13px 50px 13px;
+    outline: 0;
+    border: 1px solid black;
+    cursor: pointer;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0);
+    color: #4e19fa;
+    font-weight: 700;
+}
+
+.fill::after {
+    content: "";
+    background-color: #ffe54c;
+    width: 100%;
+    z-index: -1;
+    position: absolute;
+    height: 100%;
+    top: 7px;
+    left: 7px;
+    transition: 0.2s;
+}
+
+.fill:hover::after {
+    top: 0px;
+    left: 0px;
+}
+
+.button:hover {
+    background-color: #cce63d
+}
+
+nav {
+    background: -webkit-linear-gradient(-17deg, rgb(148, 181, 56), rgb(113, 170, 227));
+    background: linear-gradient( 303deg, rgb(111 248 115), rgb(168 212 255));
+}
